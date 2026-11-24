@@ -1,0 +1,153 @@
+{
+  "common": {
+    "loading": "Chargement…",
+    "signOut": "Se déconnecter",
+    "notInDemo": "Pas prévu dans cette démo.",
+    "back": "Retour"
+  },
+  "signIn": {
+    "hero": "La boutique, les messages et l'équipe au même endroit.",
+    "google": "Continuer avec Google",
+    "microsoft": "Continuer avec Microsoft",
+    "or": "ou",
+    "email": "E-mail",
+    "continue": "Continuer",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "otherEmail": "Utiliser un autre e-mail",
+    "signingInAs": "Connexion en tant que {{email}}",
+    "resend": "Renvoyer l'e-mail de confirmation",
+    "resent": "E-mail renvoyé. Regardez votre boîte de réception.",
+    "demoTitle": "Comptes de démonstration",
+    "demoHint": "Mot de passe pour tous : {{password}}"
+  },
+  "changePassword": {
+    "title": "Choisissez un nouveau mot de passe",
+    "hint_one": "Avant de continuer, choisissez un nouveau mot de passe d'au moins {{count}} caractère.",
+    "hint_many": "Avant de continuer, choisissez un nouveau mot de passe d'au moins {{count}} caractères.",
+    "hint_other": "Avant de continuer, choisissez un nouveau mot de passe d'au moins {{count}} caractères.",
+    "new": "Nouveau mot de passe",
+    "submit": "Enregistrer le mot de passe"
+  },
+  "businesses": {
+    "title": "Vos commerces",
+    "subtitle": "Lequel voulez-vous ouvrir ?",
+    "role": {
+      "owner": "Propriétaire",
+      "seller": "Vendeuse"
+    },
+    "create": "Créer un commerce",
+    "invitation": "J'ai un code d'invitation"
+  },
+  "tabs": {
+    "home": "Accueil",
+    "tasks": "Tâches",
+    "orders": "Commandes",
+    "messages": "Messages",
+    "more": "Plus",
+    "messagesUnread_one": "Messages, {{count}} non lu",
+    "messagesUnread_many": "Messages, {{count}} non lus",
+    "messagesUnread_other": "Messages, {{count}} non lus"
+  },
+  "home": {
+    "title": "Bonjour {{name}}",
+    "salesToday": "Ventes du jour",
+    "openTasks": "Tâches à faire",
+    "lastOrder": "Dernière commande {{when}}",
+    "noDashboard": "Votre rôle ne comprend pas le tableau de bord. Vos tâches sont dans l'onglet Tâches."
+  },
+  "tasks": {
+    "title": "Tâches",
+    "filters": {
+      "mine": "Mes tâches",
+      "offered": "Proposées",
+      "all": "Toutes"
+    },
+    "filterWithCount": "{{label}} · {{count}}",
+    "status": {
+      "in_progress": "En cours",
+      "assigned": "Attribuée",
+      "open": "Ouverte aux prises",
+      "unassigned": "Besoin de monde",
+      "done": "Terminée"
+    },
+    "slots_one": "{{taken}}/{{count}} personne",
+    "slots_many": "{{taken}}/{{count}} personnes",
+    "slots_other": "{{taken}}/{{count}} personnes",
+    "toReassign": "À réattribuer",
+    "take": "Je la prends",
+    "takeHint": "Vous ajoute aux personnes qui font cette tâche",
+    "taken": "La tâche est à vous.",
+    "new": "Nouvelle tâche",
+    "loading": "Chargement des tâches",
+    "empty": {
+      "title": "Rien ici",
+      "message": "Quand une tâche vous est confiée ou proposée à l'équipe, elle apparaît ici."
+    }
+  },
+  "orders": {
+    "title": "Commandes",
+    "number": "Commande n° {{number}}",
+    "paid": "Payée",
+    "unpaid": "Impayée",
+    "channel": {
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "shop": "En boutique",
+      "email": "E-mail"
+    }
+  },
+  "messages": {
+    "title": "Messages",
+    "unread_zero": "Aucun message non lu",
+    "unread_one": "{{count}} message non lu",
+    "unread_many": "{{count}} messages non lus",
+    "unread_other": "{{count}} messages non lus",
+    "placeholder": "Les conversations avec les clients seront ici."
+  },
+  "more": {
+    "title": "Plus",
+    "items": {
+      "dashboard": "Tableau de bord",
+      "stock": "Stock",
+      "customers": "Clients",
+      "automations": "Automatisations",
+      "integrations": "Intégrations",
+      "team": "Équipe",
+      "settings": "Réglages"
+    },
+    "simplified": "Mode simplifié",
+    "simplifiedHint": "Masque ce qui ne sert pas au quotidien.",
+    "language": "Langue",
+    "automatic": "Automatique",
+    "switchBusiness": "Changer de commerce"
+  },
+  "time": {
+    "now": "à l'instant",
+    "minutesAgo_one": "il y a {{count}} minute",
+    "minutesAgo_many": "il y a {{count}} minutes",
+    "minutesAgo_other": "il y a {{count}} minutes",
+    "hoursAgo_one": "il y a {{count}} heure",
+    "hoursAgo_many": "il y a {{count}} heures",
+    "hoursAgo_other": "il y a {{count}} heures",
+    "daysAgo_one": "il y a {{count}} jour",
+    "daysAgo_many": "il y a {{count}} jours",
+    "daysAgo_other": "il y a {{count}} jours",
+    "minutesLeft_one": "reste {{count}} minute",
+    "minutesLeft_many": "reste {{count}} minutes",
+    "minutesLeft_other": "reste {{count}} minutes",
+    "hoursLeft_one": "reste {{count}} h",
+    "hoursLeft_many": "reste {{count}} h",
+    "hoursLeft_other": "reste {{count}} h",
+    "daysLeft_one": "reste {{count}} jour",
+    "daysLeft_many": "reste {{count}} jours",
+    "daysLeft_other": "reste {{count}} jours"
+  },
+  "i18nDemo": {
+    "welcome": "Bienvenue, {{name}} !",
+    "tasks_zero": "Aucune tâche",
+    "tasks_one": "{{count}} tâche",
+    "tasks_many": "{{count}} tâches",
+    "tasks_other": "{{count}} tâches"
+  }
+}

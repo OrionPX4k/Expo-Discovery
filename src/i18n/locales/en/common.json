@@ -1,0 +1,142 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "signOut": "Sign out",
+    "notInDemo": "Not part of this demo.",
+    "back": "Back"
+  },
+  "signIn": {
+    "hero": "The shop, the messages and the team in one place.",
+    "google": "Continue with Google",
+    "microsoft": "Continue with Microsoft",
+    "or": "or",
+    "email": "Email",
+    "continue": "Continue",
+    "password": "Password",
+    "submit": "Sign in",
+    "otherEmail": "Use another email",
+    "signingInAs": "Signing in as {{email}}",
+    "resend": "Send the confirmation email again",
+    "resent": "Email sent again. Check your inbox.",
+    "demoTitle": "Demo accounts",
+    "demoHint": "Password for all of them: {{password}}"
+  },
+  "changePassword": {
+    "title": "Choose a new password",
+    "hint_one": "Before going on, choose a new password of at least {{count}} character.",
+    "hint_other": "Before going on, choose a new password of at least {{count}} characters.",
+    "new": "New password",
+    "submit": "Save the password"
+  },
+  "businesses": {
+    "title": "Your shops",
+    "subtitle": "Which one do you want to open?",
+    "role": {
+      "owner": "Owner",
+      "seller": "Seller"
+    },
+    "create": "Create a shop",
+    "invitation": "I have an invitation code"
+  },
+  "tabs": {
+    "home": "Home",
+    "tasks": "Tasks",
+    "orders": "Orders",
+    "messages": "Messages",
+    "more": "More",
+    "messagesUnread_one": "Messages, {{count}} unread",
+    "messagesUnread_other": "Messages, {{count}} unread"
+  },
+  "home": {
+    "title": "Hello {{name}}",
+    "salesToday": "Sales today",
+    "openTasks": "Tasks to do",
+    "lastOrder": "Last order {{when}}",
+    "noDashboard": "Your role doesn't include the dashboard. Your tasks are in the Tasks tab."
+  },
+  "tasks": {
+    "title": "Tasks",
+    "filters": {
+      "mine": "My tasks",
+      "offered": "Offered",
+      "all": "All"
+    },
+    "filterWithCount": "{{label}} · {{count}}",
+    "status": {
+      "in_progress": "In progress",
+      "assigned": "Assigned",
+      "open": "Open to take",
+      "unassigned": "Needs people",
+      "done": "Done"
+    },
+    "slots_one": "{{taken}}/{{count}} person",
+    "slots_other": "{{taken}}/{{count}} people",
+    "toReassign": "To reassign",
+    "take": "Take it",
+    "takeHint": "Adds you to the people doing this task",
+    "taken": "The task is yours.",
+    "new": "New task",
+    "loading": "Loading tasks",
+    "empty": {
+      "title": "Nothing here",
+      "message": "When a task is given to you or offered to the team, it shows up here."
+    }
+  },
+  "orders": {
+    "title": "Orders",
+    "number": "Order #{{number}}",
+    "paid": "Paid",
+    "unpaid": "Unpaid",
+    "channel": {
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "shop": "In the shop",
+      "email": "Email"
+    }
+  },
+  "messages": {
+    "title": "Messages",
+    "unread_zero": "No unread messages",
+    "unread_one": "{{count}} unread message",
+    "unread_other": "{{count}} unread messages",
+    "placeholder": "Conversations with customers will be here."
+  },
+  "more": {
+    "title": "More",
+    "items": {
+      "dashboard": "Dashboard",
+      "stock": "Stock",
+      "customers": "Customers",
+      "automations": "Automations",
+      "integrations": "Integrations",
+      "team": "Team",
+      "settings": "Settings"
+    },
+    "simplified": "Simplified mode",
+    "simplifiedHint": "Hides what isn't needed day to day.",
+    "language": "Language",
+    "automatic": "Automatic",
+    "switchBusiness": "Switch shop"
+  },
+  "time": {
+    "now": "just now",
+    "minutesAgo_one": "{{count}} minute ago",
+    "minutesAgo_other": "{{count}} minutes ago",
+    "hoursAgo_one": "{{count}} hour ago",
+    "hoursAgo_other": "{{count}} hours ago",
+    "daysAgo_one": "{{count}} day ago",
+    "daysAgo_other": "{{count}} days ago",
+    "minutesLeft_one": "{{count}} minute left",
+    "minutesLeft_other": "{{count}} minutes left",
+    "hoursLeft_one": "{{count}} hour left",
+    "hoursLeft_other": "{{count}} hours left",
+    "daysLeft_one": "{{count}} day left",
+    "daysLeft_other": "{{count}} days left"
+  },
+  "i18nDemo": {
+    "welcome": "Welcome, {{name}}!",
+    "tasks_zero": "No tasks",
+    "tasks_one": "{{count}} task",
+    "tasks_other": "{{count}} tasks"
+  }
+}

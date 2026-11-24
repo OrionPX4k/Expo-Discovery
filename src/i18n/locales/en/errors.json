@@ -1,0 +1,154 @@
+{
+  "codes": {
+    "network": "Can't reach the server. Check your connection and try again.",
+    "bad_response": "The server answered something unexpected. Try again.",
+    "aborted": "Cancelled.",
+    "bad_request": "Something went wrong on our side. Try again; if it keeps happening, tell us.",
+    "unauthenticated": "Your session ended. Sign in again.",
+    "missing_idempotency_key": "Something went wrong on our side. Try again; if it keeps happening, tell us.",
+    "precondition_required": "Something went wrong on our side. Try again; if it keeps happening, tell us.",
+    "rate_limited": "Too many requests. Wait a few seconds.",
+    "too_many_attempts": "Too many failed attempts. Try again in a few minutes.",
+    "csrf_rejected": "The request didn't look like it came from this app. Reload and try again.",
+    "session_expired": "Your session has run out. Sign in again.",
+    "password_change_required": "Your password has to be changed before you can go on.",
+    "reauth_required": "Enter your password again to do that.",
+    "file_too_large": "That file is too large (10 MB at most).",
+    "unsupported_file_type": "Only photos (JPEG, PNG, WebP, GIF) and PDFs can be attached.",
+    "files_unavailable": "Files can't be stored right now. Try again in a moment.",
+    "validation": "Some fields need fixing.",
+    "internal": "Something went wrong on our side. Try again in a moment.",
+    "forbidden": "You don't have permission to do that.",
+    "module_disabled": "This part is turned off for the business.",
+    "not_found": "That doesn't exist, or you can't see it.",
+    "conflict": {
+      "version": "Someone changed this in the meantime. It has been reloaded; try again.",
+      "idempotency_mismatch": "This request was already sent with different data."
+    },
+    "auth": {
+      "invalid_credentials": "Wrong email or password.",
+      "wrong_password": "That isn't your current password.",
+      "email_not_confirmed": "Confirm your email first. Check your inbox for the link.",
+      "link_expired": "This link has expired or was already used. Ask for a new one.",
+      "link_conflict": "That Google or Microsoft account already belongs to another person.",
+      "last_method": "You can't remove your only way of signing in.",
+      "method_unavailable": "That way of signing in isn't available here.",
+      "unavailable": "Signing in isn't available right now. Try again in a moment.",
+      "cancelled": "Sign-in was cancelled."
+    },
+    "password": {
+      "too_short": "That password is too short.",
+      "too_long": "That password is too long.",
+      "breached": "That password appears in known data breaches. Choose another one.",
+      "contains_identity": "The password contains your name or email. Choose another one.",
+      "too_simple": "That password is too simple. Mix more different characters."
+    },
+    "access": {
+      "escalation": "You can't hand out permissions you don't have yourself.",
+      "owner_only": "Only an owner can do that.",
+      "email_not_verified": "Your email address is not verified yet.",
+      "invitation_email_mismatch": "That invitation was sent to another email address.",
+      "invitation_not_found": "That invitation code doesn't exist or was already used.",
+      "invitation_expired": "That invitation has expired. Ask for a new one.",
+      "last_owner": "The business needs at least one owner. Make someone else owner first.",
+      "owner_role_protected": "The Owner role can't be changed or deleted.",
+      "role_in_use": "People still have this role. Give them another one first.",
+      "already_member": "You are already in this business.",
+      "name_taken": "That name is already used.",
+      "group_in_use": "An open task is still offered to this group. Cancel it or wait until it fills.",
+      "invitation_closed": "That invitation was already accepted or cancelled.",
+      "confirmation_mismatch": "That's not the business name. Type it exactly to confirm.",
+      "business_not_closed": "This business isn't deleted.",
+      "restore_too_late": "Too late: this business is being erased.",
+      "sole_owner": "You're the only owner of a business that has other people in it. Make someone else owner there, or delete that business, first."
+    },
+    "customers": {
+      "has_orders": "This customer has orders, so they stay. Their orders need them.",
+      "erased": "This customer's personal data was erased, so they can't be changed."
+    },
+    "sales": {
+      "order_closed": "This order is closed. Reopen it to change it.",
+      "tag_name_taken": "There is already a tag with that name.",
+      "too_many_tags": "The business has as many tags as it can have."
+    },
+    "catalog": {
+      "sku_taken": "Another item already has that SKU.",
+      "barcode_taken": "Another item already has that barcode.",
+      "item_archived": "This item is archived. Restore it first.",
+      "external_read_only": "This item comes from another system, so only its stock settings can be changed here.",
+      "not_tracked": "This item doesn't track stock. Turn tracking on first.",
+      "stock_negative": "That would leave less than zero on hand.",
+      "snapshot_expired": "That import expired. Start a new one.",
+      "snapshot_closed": "That import is already complete.",
+      "snapshot_empty": "The import carried no items, so nothing was archived."
+    },
+    "fulfilment": {
+      "number_taken": "That tracking number is already followed on this order.",
+      "too_many_shipments": "The order already has as many parcels as it can have.",
+      "shipment_finished": "This parcel is finished, so there is nothing to check.",
+      "refresh_too_soon": "The carrier was asked a moment ago. Wait a bit before checking again."
+    },
+    "channels": {
+      "window_closed": "The customer has to write first: the reply window is closed.",
+      "connection_unavailable": "This messaging account isn't working right now, so nothing can be sent. Check it in Integrations.",
+      "already_linked": "This conversation is already linked to a customer.",
+      "customer_required": "Link the conversation to a customer first. An order is taken for a customer.",
+      "file_unavailable": "That file can't be sent: it was already sent, or it isn't there any more."
+    },
+    "connector": {
+      "wrong_category": "This key's connection is not a catalog connection."
+    },
+    "automations": {
+      "too_many_rules": "The business has as many automations as it can have."
+    },
+    "files": {
+      "too_many": "It already has as many files as it can have."
+    },
+    "integrations": {
+      "provider_unavailable": "This service isn't offered here.",
+      "not_simulable": "This service can't be simulated."
+    },
+    "work": {
+      "not_in_audience": "This task was offered to other groups.",
+      "not_your_assignment": "You're not on this task.",
+      "not_auction": "Only tasks offered to the team can be taken.",
+      "not_direct": "Only tasks given to specific people can be turned down.",
+      "already_started": "You've started it, so you can't give it back now.",
+      "task_closed": "This task is finished or cancelled, so nobody can write in its chat.",
+      "auction_full": "Too late: enough people already took this task.",
+      "auction_expired": "This task can no longer be taken.",
+      "assignment_done": "You already finished this task.",
+      "file_unavailable": "That file can't be sent: it was already sent, or it isn't there any more."
+    }
+  },
+  "fallback": {
+    "forbidden": "You can't do that.",
+    "notFound": "That doesn't exist any more.",
+    "conflict": "That can't be done right now.",
+    "server": "Something went wrong. Try again in a moment.",
+    "other": "Something went wrong."
+  },
+  "fields": {
+    "required": "Required.",
+    "invalid": "This isn't valid.",
+    "too_long": "Too long.",
+    "too_small": "Too small.",
+    "too_large": "Too large.",
+    "too_many": "Too many.",
+    "not_integer": "Enter a whole number.",
+    "not_found": "Not found.",
+    "in_the_future": "Can't be in the future.",
+    "archived": "This one is archived.",
+    "unknown": "Not expected here."
+  },
+  "actions": {
+    "retry": "Try again",
+    "signIn": "Sign in again",
+    "changePassword": "Change my password",
+    "reload": "Reload",
+    "back": "Go back"
+  },
+  "wait_one": "Try again in {{count}} second.",
+  "wait_other": "Try again in {{count}} seconds.",
+  "reference": "Ref. {{id}}"
+}

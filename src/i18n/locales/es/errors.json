@@ -1,0 +1,155 @@
+{
+  "codes": {
+    "network": "No se puede conectar con el servidor. Revisa tu conexión y vuelve a intentarlo.",
+    "bad_response": "El servidor respondió algo inesperado. Vuelve a intentarlo.",
+    "aborted": "Cancelado.",
+    "bad_request": "Algo ha fallado por nuestra parte. Vuelve a intentarlo; si sigue pasando, avísanos.",
+    "unauthenticated": "Tu sesión ha terminado. Vuelve a iniciar sesión.",
+    "missing_idempotency_key": "Algo ha fallado por nuestra parte. Vuelve a intentarlo; si sigue pasando, avísanos.",
+    "precondition_required": "Algo ha fallado por nuestra parte. Vuelve a intentarlo; si sigue pasando, avísanos.",
+    "rate_limited": "Demasiadas peticiones. Espera unos segundos.",
+    "too_many_attempts": "Demasiados intentos fallidos. Vuelve a intentarlo en unos minutos.",
+    "csrf_rejected": "La petición no parecía venir de la aplicación. Recarga y vuelve a intentarlo.",
+    "session_expired": "Tu sesión ha caducado. Vuelve a iniciar sesión.",
+    "password_change_required": "Tienes que cambiar tu contraseña antes de continuar.",
+    "reauth_required": "Vuelve a escribir tu contraseña para hacer esto.",
+    "file_too_large": "Ese archivo pesa demasiado (10 MB como máximo).",
+    "unsupported_file_type": "Solo se pueden adjuntar fotos (JPEG, PNG, WebP, GIF) y PDF.",
+    "files_unavailable": "Ahora mismo no se pueden guardar archivos. Vuelve a intentarlo en un momento.",
+    "validation": "Hay campos que corregir.",
+    "internal": "Algo ha fallado por nuestra parte. Vuelve a intentarlo en un momento.",
+    "forbidden": "No tienes permiso para hacer esto.",
+    "module_disabled": "Esta parte está desactivada para el comercio.",
+    "not_found": "No existe, o no puedes verlo.",
+    "conflict": {
+      "version": "Alguien lo ha cambiado mientras tanto. Se ha recargado: vuelve a intentarlo.",
+      "idempotency_mismatch": "Esta petición ya se envió con otros datos."
+    },
+    "auth": {
+      "invalid_credentials": "Correo o contraseña incorrectos.",
+      "wrong_password": "Esa no es tu contraseña actual.",
+      "email_not_confirmed": "Confirma primero tu correo: el enlace está en tu bandeja de entrada.",
+      "link_expired": "Este enlace ha caducado o ya se usó. Pide uno nuevo.",
+      "link_conflict": "Esa cuenta de Google o Microsoft ya pertenece a otra persona.",
+      "last_method": "No puedes quitar tu única forma de iniciar sesión.",
+      "method_unavailable": "Esa forma de iniciar sesión no está disponible aquí.",
+      "unavailable": "Ahora mismo no se puede iniciar sesión. Vuelve a intentarlo en un momento.",
+      "cancelled": "Se canceló el inicio de sesión."
+    },
+    "password": {
+      "too_short": "Esa contraseña es demasiado corta.",
+      "too_long": "Esa contraseña es demasiado larga.",
+      "breached": "Esa contraseña aparece en filtraciones de datos conocidas. Elige otra.",
+      "contains_identity": "La contraseña contiene tu nombre o tu correo. Elige otra.",
+      "too_simple": "Esa contraseña es demasiado sencilla. Mezcla más caracteres distintos."
+    },
+    "access": {
+      "escalation": "No puedes dar permisos que tú no tienes.",
+      "owner_only": "Solo un propietario puede hacer esto.",
+      "email_not_verified": "Tu correo todavía no está verificado.",
+      "invitation_email_mismatch": "Esa invitación se envió a otro correo.",
+      "invitation_not_found": "Ese código de invitación no existe o ya se usó.",
+      "invitation_expired": "Esa invitación ha caducado. Pide una nueva.",
+      "last_owner": "El comercio necesita al menos un propietario. Nombra a otra persona primero.",
+      "owner_role_protected": "El rol Propietario no se puede cambiar ni borrar.",
+      "role_in_use": "Todavía hay personas con este rol. Dales otro primero.",
+      "already_member": "Ya formas parte de este comercio.",
+      "name_taken": "Ese nombre ya está en uso.",
+      "group_in_use": "Todavía hay una tarea abierta ofrecida a este grupo. Cancélala o espera a que se complete.",
+      "invitation_closed": "Esa invitación ya se aceptó o se canceló.",
+      "confirmation_mismatch": "Ese no es el nombre del comercio. Escríbelo exactamente para confirmar.",
+      "business_not_closed": "Este comercio no está borrado.",
+      "restore_too_late": "Demasiado tarde: este comercio se está borrando.",
+      "sole_owner": "Eres el único propietario de un comercio con más personas. Nombra a otro propietario allí, o borra ese comercio, primero."
+    },
+    "customers": {
+      "has_orders": "Este cliente tiene pedidos, así que se queda: sus pedidos lo necesitan.",
+      "erased": "Los datos personales de este cliente se borraron, así que ya no se puede cambiar."
+    },
+    "sales": {
+      "order_closed": "Este pedido está cerrado. Reábrelo para cambiarlo.",
+      "tag_name_taken": "Ya hay una etiqueta con ese nombre.",
+      "too_many_tags": "El comercio ya tiene el máximo de etiquetas."
+    },
+    "catalog": {
+      "sku_taken": "Otro artículo ya tiene esa referencia.",
+      "barcode_taken": "Otro artículo ya tiene ese código de barras.",
+      "item_archived": "Este artículo está archivado. Restáuralo primero.",
+      "external_read_only": "Este artículo viene de otro sistema: aquí solo se cambian sus ajustes de stock.",
+      "not_tracked": "Este artículo no lleva control de stock. Actívalo primero.",
+      "stock_negative": "El stock quedaría por debajo de cero.",
+      "snapshot_expired": "Esa importación ha caducado. Empieza otra.",
+      "snapshot_closed": "Esa importación ya está terminada.",
+      "snapshot_empty": "La importación no traía artículos, así que no se archivó nada."
+    },
+    "fulfilment": {
+      "number_taken": "Ese número de seguimiento ya se sigue en este pedido.",
+      "too_many_shipments": "El pedido ya tiene el máximo de paquetes.",
+      "shipment_finished": "Este paquete ya terminó su recorrido: no hay nada que comprobar.",
+      "refresh_too_soon": "Se acaba de consultar al transportista. Espera un poco antes de volver a comprobar."
+    },
+    "channels": {
+      "window_closed": "El cliente tiene que escribir primero: la ventana de respuesta está cerrada.",
+      "connection_unavailable": "Esta cuenta de mensajería no funciona ahora mismo, así que no se puede enviar nada. Revísala en Integraciones.",
+      "already_linked": "Esta conversación ya está vinculada a un cliente.",
+      "customer_required": "Vincula primero la conversación a un cliente: un pedido se hace para un cliente.",
+      "file_unavailable": "Ese archivo no se puede enviar: ya se envió, o ya no existe."
+    },
+    "connector": {
+      "wrong_category": "La conexión de esta clave no es una conexión de catálogo."
+    },
+    "automations": {
+      "too_many_rules": "El comercio ya tiene el máximo de automatizaciones."
+    },
+    "files": {
+      "too_many": "Ya tiene el máximo de archivos."
+    },
+    "integrations": {
+      "provider_unavailable": "Este servicio no se ofrece aquí.",
+      "not_simulable": "Este servicio no se puede simular."
+    },
+    "work": {
+      "not_in_audience": "Esta tarea se ofreció a otros grupos.",
+      "not_your_assignment": "No participas en esta tarea.",
+      "not_auction": "Solo se pueden coger las tareas ofrecidas al equipo.",
+      "not_direct": "Solo se pueden rechazar las tareas dadas a personas concretas.",
+      "already_started": "Ya la has empezado, así que no puedes devolverla.",
+      "task_closed": "Esta tarea está terminada o cancelada: nadie puede escribir en su chat.",
+      "auction_full": "Demasiado tarde: ya la han cogido suficientes personas.",
+      "auction_expired": "Esta tarea ya no se puede coger.",
+      "assignment_done": "Ya terminaste esta tarea.",
+      "file_unavailable": "Ese archivo no se puede enviar: ya se envió, o ya no existe."
+    }
+  },
+  "fallback": {
+    "forbidden": "No puedes hacer esto.",
+    "notFound": "Ya no existe.",
+    "conflict": "Ahora mismo no se puede.",
+    "server": "Algo ha fallado. Vuelve a intentarlo en un momento.",
+    "other": "Algo ha fallado."
+  },
+  "fields": {
+    "required": "Obligatorio.",
+    "invalid": "No es válido.",
+    "too_long": "Demasiado largo.",
+    "too_small": "Demasiado pequeño.",
+    "too_large": "Demasiado grande.",
+    "too_many": "Demasiados.",
+    "not_integer": "Escribe un número entero.",
+    "not_found": "No encontrado.",
+    "in_the_future": "No puede estar en el futuro.",
+    "archived": "Está archivado.",
+    "unknown": "No se esperaba aquí."
+  },
+  "actions": {
+    "retry": "Reintentar",
+    "signIn": "Volver a iniciar sesión",
+    "changePassword": "Cambiar mi contraseña",
+    "reload": "Recargar",
+    "back": "Volver"
+  },
+  "wait_one": "Vuelve a intentarlo en {{count}} segundo.",
+  "wait_many": "Vuelve a intentarlo en {{count}} segundos.",
+  "wait_other": "Vuelve a intentarlo en {{count}} segundos.",
+  "reference": "Ref. {{id}}"
+}
